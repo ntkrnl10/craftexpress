@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/Logo.png" alt="CraftExpress Logo" width="1000" />
+<img src="docs/Logo.png" alt="CraftExpress Logo" width="500" />
 
 <h1>CraftExpress</h1>
 

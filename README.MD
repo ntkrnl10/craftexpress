@@ -19,7 +19,7 @@ CraftExpress is a free, offline-first Android photo editor built with Kotlin, Je
 
 <div align="center">
 
-<img src="docs/Screenshot.png" alt="CraftExpress App Screenshot" width="420" />
+<img src="docs/Screenshot.png" alt="CraftExpress App Screenshot" width="750" />
 
 *CraftExpress editor interface on Android - non-destructive tone, colour, and local AI adjustments.*
 

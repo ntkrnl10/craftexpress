@@ -1,11 +1,17 @@
-# CraftExpress
+<div align="center">
+
+<img src="docs/Logo.png" alt="CraftExpress Logo" width="1000" />
+
+<h1>CraftExpress</h1>
+
+**Photography without unnecessary barriers.**
 
 [![Release](https://img.shields.io/github/v/release/ntkrnl10/craftexpress?label=release)](https://github.com/ntkrnl10/craftexpress/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Android%20(arm64--v8a)-3DDC84?logo=android&logoColor=white)](https://github.com/ntkrnl10/craftexpress/releases)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/ahzZMZ5BHk)
 
-**Photography without unnecessary barriers.**
+</div>
 
 CraftExpress is a free, offline-first Android photo editor built with Kotlin, Jetpack Compose, and Material Design 3 — offering a 32-bit floating-point colour pipeline, on-device AI tools, and pro HDR/RAW export without ads, subscriptions, or mandatory cloud accounts.
 
@@ -96,7 +102,6 @@ Contributors and AI coding agents should read [`AGENTS.MD`](AGENTS.MD) before ma
 ## Community & License
 
 - **Discord:** [discord.gg/ahzZMZ5BHk](https://discord.gg/ahzZMZ5BHk) — share edits, report device-specific bugs, or suggest features.
-- **Developer:** [1clangg](https://github.com/ntkrnl10)
 - **License:** Distributed under the **[Apache License 2.0](LICENSE)**.
 
 Third-party open-source libraries (Jetpack Compose, AndroidX, Coil, Backdrop, MediaPipe Tasks Vision, TensorFlow Lite / LiteRT) retain their respective open-source licenses.

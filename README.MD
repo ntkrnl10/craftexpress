@@ -13,15 +13,23 @@
 
 </div>
 
-CraftExpress is a free, offline-first Android photo editor built with Kotlin, Jetpack Compose, and Material Design 3 — offering a 32-bit floating-point colour pipeline, on-device AI tools, and pro HDR/RAW export without ads, subscriptions, or mandatory cloud accounts.
+CraftExpress is a free, offline-first Android photo editor built with Kotlin, Jetpack Compose, and Material Design 3 - offering a 32-bit floating-point colour pipeline, on-device AI tools, and pro HDR/RAW export without ads, subscriptions, or mandatory cloud accounts.
 
 [Features](#features) · [Everything in the box](#everything-in-the-box) · [RAW & HDR](#raw--hdr) · [Under the hood](#under-the-hood) · [Download](#download) · [Building from Source](#building-from-source) · [Community & License](#community--license)
+
+<div align="center">
+
+<img src="docs/Screenshot.png" alt="CraftExpress App Screenshot" width="420" />
+
+*CraftExpress editor interface on Android - non-destructive tone, colour, and local AI adjustments.*
+
+</div>
 
 ---
 
 | | |
 |---|---|
-| **🎛️ Familiar by design**<br>Photography-first controls, non-destructive sliders, instant before/after comparison and full undo/redo history right where your thumb expects them. | **⚡ Native and fast**<br>A 32-bit floating-point colour pipeline, AGSL GPU preview, RAM-tiered scaling and scratch buffer pooling tuned for real-world `arm64` phones — no ads, no cloud lag, no waiting. |
+| **🎛️ Familiar by design**<br>Photography-first controls, non-destructive sliders, instant before/after comparison and full undo/redo history right where your thumb expects them. | **⚡ Native and fast**<br>A 32-bit floating-point colour pipeline, AGSL GPU preview, RAM-tiered scaling and scratch buffer pooling tuned for real-world `arm64` phones, no ads, no cloud lag, no waiting. |
 | **🗂️ Real RAW & HDR**<br>Import and export 16-bit Linear RAW (`.dng`), Ultra HDR gainmaps and 10-bit HDR HEIC alongside standard JPEG, keeping highlight headroom intact. | **🔒 Local-first & private**<br>On-device subject and sky masking, face reshape and blemish retouch run completely offline via MediaPipe & LiteRT. No accounts, no tracking, no uploads. |
 
 ---
@@ -79,7 +87,13 @@ CraftExpress treats high-dynamic-range capture and wide-bit-depth editing as fir
 1. Download **`CraftExpress-v1.0.0-arm64.apk`** from **[GitHub Releases](https://github.com/ntkrnl10/craftexpress/releases/latest)**.
 2. Open the APK on your Android (`arm64-v8a`) device and allow installation if prompted.
 
-> **Note on `v1.0.0`:** CraftExpress `v1.0.0` ships a complete single-photo RAW/HDR colour pipeline and on-device ML toolset. Uncompressed 16-bit Linear `.dng` exports prioritize maximum bit-depth fidelity, which produces large files that take a few seconds to decode on entry-level SoCs. Multi-layer compositing and cloud sync are intentionally excluded to keep the app fast, private and lightweight.
+> [!NOTE] 
+> CraftExpress `v1.0.0` ships a complete single-photo RAW/HDR colour pipeline and on-device ML toolset. Uncompressed 16-bit Linear `.dng` exports prioritize maximum bit-depth fidelity, which produces large files that take a few seconds to decode on entry-level SoCs. Multi-layer compositing and cloud sync are intentionally excluded to keep the app fast, private and lightweight.
+
+> [!WARNING]
+> - Android 12 and below, 32-bit ARM (`armeabi-v7a`), and `x86`/`x86_64` devices are not supported.
+> - Full gainmap export requires **Android 14 (`API 34`) or higher** (Android 13 falls back to standard SDR export).
+> - Supports 16-bit Linear RGB DNG round-trips only. Camera-sensor Bayer RAW files, lossless DNG compression, and embedded thumbnails are not implemented in `v1.0.0`.
 
 ---
 
@@ -101,9 +115,11 @@ Contributors and AI coding agents should read [`AGENTS.MD`](AGENTS.MD) before ma
 
 ## Community & License
 
-- **Discord:** [discord.gg/ahzZMZ5BHk](https://discord.gg/ahzZMZ5BHk) — share edits, report device-specific bugs, or suggest features.
+- **Discord:** [discord.gg/ahzZMZ5BHk](https://discord.gg/ahzZMZ5BHk)
 - **License:** Distributed under the **[Apache License 2.0](LICENSE)**.
 
 Third-party open-source libraries (Jetpack Compose, AndroidX, Coil, Backdrop, MediaPipe Tasks Vision, TensorFlow Lite / LiteRT) retain their respective open-source licenses.
 
 Adobe and Adobe Lightroom Mobile are trademarks or registered trademarks of Adobe Inc. in the United States and/or other countries. CraftExpress is an independent, open-source project and is not affiliated with, sponsored by, or endorsed by Adobe Inc.; these names are used only to describe the photography workflows it is inspired by.
+
+**made with love <3**

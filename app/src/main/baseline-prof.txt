@@ -1,0 +1,67 @@
+# CraftExpress ART Baseline Profile (Startup, Library Scroll, Viewer Pager & Harmonix Engine)
+Lcom/craftexpress/app/CraftExpressApplication;
+HSPLcom/craftexpress/app/CraftExpressApplication;->**(**)**
+Lcom/craftexpress/app/MainActivity;
+HSPLcom/craftexpress/app/MainActivity;->**(**)**
+Lcom/craftexpress/app/di/AppContainer;
+HSPLcom/craftexpress/app/di/AppContainer;->**(**)**
+Lcom/craftexpress/app/ui/CraftExpressAppKt;
+HSPLcom/craftexpress/app/ui/CraftExpressAppKt;->**(**)**
+Lcom/craftexpress/app/ui/navigation/CraftExpressNavHostKt;
+HSPLcom/craftexpress/app/ui/navigation/CraftExpressNavHostKt;->**(**)**
+Lcom/craftexpress/app/ui/theme/ThemeKt;
+HSPLcom/craftexpress/app/ui/theme/ThemeKt;->**(**)**
+Lcom/craftexpress/app/ui/theme/ColorKt;
+Lcom/craftexpress/app/ui/theme/LocalThemeSettingsRepository;
+HSPLcom/craftexpress/app/ui/theme/LocalThemeSettingsRepository;->**(**)**
+
+# Library Shell, Grid, Floating Island Nav & Organizers
+Lcom/craftexpress/app/ui/library/LibraryScreenKt;
+HSPLcom/craftexpress/app/ui/library/LibraryScreenKt;->**(**)**
+Lcom/craftexpress/app/ui/library/LibraryViewModel;
+HSPLcom/craftexpress/app/ui/library/LibraryViewModel;->**(**)**
+Lcom/craftexpress/app/data/LibraryOrganizer;
+HSPLcom/craftexpress/app/data/LibraryOrganizer;->**(**)**
+Lcom/craftexpress/app/data/LocalPhotoLibraryRepository;
+HSPLcom/craftexpress/app/data/LocalPhotoLibraryRepository;->**(**)**
+Lcom/craftexpress/app/data/LocalFavoritesRepository;
+Lcom/craftexpress/app/data/LocalLibraryPreferencesRepository;
+
+# Photo Detail Viewer & Pager
+Lcom/craftexpress/app/ui/detail/PhotoDetailScreenKt;
+HSPLcom/craftexpress/app/ui/detail/PhotoDetailScreenKt;->**(**)**
+Lcom/craftexpress/app/ui/detail/PhotoDetailViewModel;
+HSPLcom/craftexpress/app/ui/detail/PhotoDetailViewModel;->**(**)**
+
+# Photo Editor Chrome & Core Harmonix Engine
+Lcom/craftexpress/app/ui/editor/PhotoEditorScreenKt;
+HSPLcom/craftexpress/app/ui/editor/PhotoEditorScreenKt;->**(**)**
+Lcom/craftexpress/app/ui/editor/PhotoEditorViewModel;
+HSPLcom/craftexpress/app/ui/editor/PhotoEditorViewModel;->**(**)**
+Lcom/craftexpress/app/editing/pipeline/AdjustmentMath;
+HSPLcom/craftexpress/app/editing/pipeline/AdjustmentMath;->**(**)**
+Lcom/craftexpress/app/editing/pipeline/StagedCpuRenderEngine;
+HSPLcom/craftexpress/app/editing/pipeline/StagedCpuRenderEngine;->**(**)**
+Lcom/craftexpress/app/editing/pipeline/CpuPixelEditProcessor;
+HSPLcom/craftexpress/app/editing/pipeline/CpuPixelEditProcessor;->**(**)**
+Lcom/craftexpress/app/editing/pipeline/PreviewBufferPool;
+HSPLcom/craftexpress/app/editing/pipeline/PreviewBufferPool;->**(**)**
+Lcom/craftexpress/app/editing/pipeline/PhotoEditingEngine;
+Lcom/craftexpress/app/editing/pipeline/CpuRenderSession;
+HSPLcom/craftexpress/app/editing/pipeline/CpuRenderSession;->**(**)**
+Lcom/craftexpress/app/editing/vision/HarmonixVisionProcessor;
+HSPLcom/craftexpress/app/editing/vision/HarmonixVisionProcessor;->**(**)**
+Lcom/craftexpress/app/editing/depth/OpticalDepthBlurProcessor;
+HSPLcom/craftexpress/app/editing/depth/OpticalDepthBlurProcessor;->**(**)**
+Lcom/craftexpress/app/editing/export/StripPixelEditProcessor;
+HSPLcom/craftexpress/app/editing/export/StripPixelEditProcessor;->**(**)**
+
+# Coil & Compose Hot Scroll / Pager Paths
+Lcoil3/RealImageLoader;
+HSPLcoil3/RealImageLoader;->**(**)**
+Lcoil3/compose/AsyncImageKt;
+HSPLcoil3/compose/AsyncImageKt;->**(**)**
+Landroidx/compose/foundation/lazy/grid/LazyGridKt;
+HSPLandroidx/compose/foundation/lazy/grid/LazyGridKt;->**(**)**
+Landroidx/compose/foundation/pager/PagerKt;
+HSPLandroidx/compose/foundation/pager/PagerKt;->**(**)**

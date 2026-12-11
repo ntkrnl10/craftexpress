@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal viewfinder crop corners inside the 66dp adaptive safe zone -->
+    <path
+        android:pathData="M34,42 L34,34 L42,34 M66,34 L74,34 L74,42 M74,66 L74,74 L66,74 M42,74 L34,74 L34,66"
+        android:strokeWidth="3.5"
+        android:strokeColor="#EAECEF"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter" />
+    <!-- Subtle inner precision frame -->
+    <path
+        android:pathData="M43,43 H65 V65 H43 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#6E747E" />
+    <!-- Center focus reticle -->
+    <path
+        android:fillColor="#8FB3D9"
+        android:pathData="M54,51.5 A2.5,2.5 0 1,1 53.99,51.5 Z" />
+</vector>

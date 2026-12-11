@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path
+        name="exported_pictures"
+        path="Pictures/CraftExpress/" />
+    <cache-path
+        name="external_imports"
+        path="external_imports/" />
+    <cache-path
+        name="external_exports"
+        path="external_exports/" />
+</paths>

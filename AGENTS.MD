@@ -1,12 +1,35 @@
 # CraftExpress — Agent Instructions
 
-## 1. Project Identity
+## 1. Project Identity & Vision
+
+**A photography-focused Android editing application.**
 
 CraftExpress is an Android-first photography application designed as a free, independent alternative to Adobe Lightroom Mobile.
 
-It is a dedicated photography workflow, not a general-purpose image editor with photography features added as an afterthought.
+It is a dedicated photography workflow, not a general-purpose image editor with photography features added as an afterthought. The project focuses on delivering a high-quality mobile photography experience through precise image adjustments, professional editing capabilities, a well-organized photo library, and a polished Material Design 3 user interface.
 
-The project focuses on delivering a high-quality mobile photography experience through precise image adjustments, professional editing capabilities, a well-organized photo library, and a polished user interface.
+Photography editing should be accessible without unnecessary subscriptions, advertisements, or mandatory cloud services.
+
+### Five Fundamental Priorities
+
+- **Image Quality** — Preserve image details and deliver reliable processing.
+- **Precision** — Provide meaningful control over photographic adjustments.
+- **Performance** — Keep editing responsive across a range of Android devices.
+- **Privacy** — Prioritize local processing and user-controlled data.
+- **Accessibility** — Keep essential editing capabilities free.
+
+### Project Principles Summary
+
+| Principle | Direction |
+|---|---|
+| Platform | Android-first |
+| Product | Photography editor |
+| Business model | No advertisements; no mandatory subscription for core editing |
+| Processing | Local-first |
+| Privacy | User-controlled |
+| Editing | Non-destructive wherever practical |
+| Design | Material Design 3 foundation |
+| Development | Maintainable and performance-conscious |
 
 ### Project Goals
 
@@ -75,10 +98,15 @@ All development decisions should follow these principles.
 
 ### Privacy
 
-- Request only permissions that are necessary.
-- Prefer Android Photo Picker and scoped media access.
-- Do not collect unnecessary personal information.
-- Do not introduce analytics or tracking without explicit project approval.
+Privacy is a core project principle. CraftExpress must:
+
+- Prioritize on-device processing.
+- Avoid unnecessary data collection.
+- Avoid mandatory account registration.
+- Avoid uploading photographs without user consent.
+- Respect Android's media-access and permission model.
+- Request only permissions that are necessary, preferring Android Photo Picker and scoped media access.
+- Never introduce analytics or tracking without explicit project approval.
 - Never transmit private photographs or metadata without user consent.
 
 ---
@@ -123,7 +151,7 @@ Keep the repository minimal and intentional.
 
 The repository should evolve naturally as the application develops.
 
-Do not force a predetermined architecture onto the project before its requirements justify it.
+Development decisions should prioritize actual requirements rather than speculative architecture.
 
 ---
 
@@ -269,17 +297,15 @@ Prefer actively maintained, appropriately licensed open-source libraries.
 
 Never copy proprietary source code, assets, or protected implementation details from reference applications.
 
-Independent implementations must respect the licenses of their dependencies.
+Independent implementations and third-party dependencies/assets must retain and respect their respective license requirements.
 
 ---
 
 ## 9. Reference Research and REA
 
+Adobe Lightroom Mobile serves as a primary reference for understanding photography workflows and editing experiences. CraftExpress is an independent project: it does not intend to reproduce proprietary source code, protected assets, or internal implementations, and its functionality and design are developed independently.
+
 REA (Reverse Engineer Anything) may be used to investigate reference applications.
-
-Primary reference:
-
-- Adobe Lightroom Mobile.
 
 Research objectives may include:
 
@@ -420,5 +446,4 @@ Image quality, editing precision, performance, privacy, usability, and maintaina
 Build deliberately.
 
 Keep things simple when possible.
-
 Make every implementation earn its place in the project.
